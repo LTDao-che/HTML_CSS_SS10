@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.menu {
+    padding: 60px 0;
+    background: #f8f8f8;
+}
+
+.menu h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 32px;
+}
+.food {
+    width: 1200px;
+    margin: auto;
+
+    display: flex;
+    flex-wrap: wrap;                 
+    gap: 24px;
+    justify-content: center;
+}
+
+.dish{
+    width: calc(33.333% - 16px);     
+
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+    overflow: hidden;
+
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.dish:hover {
+    transform: translateY(-6px);
+}
+
+.dish img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;              
+}
+
+.dish h3 {
+    font-size: 16px;
+    margin: 12px 10px 4px;
+}
+
+.dish span {
+    font-size: 14px;
+    color: #c29a5b;
+    margin-bottom: 12px;
+    display: block;
+}
+
+.small-dish{
+    width: calc(16.666% - 16px);     
+
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+    overflow: hidden;
+
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.small-dish:hover {
+    transform: translateY(-6px);
+}
+
+.small-dish img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;              
+}
+
+.small-dish h3 {
+    font-size: 16px;
+    margin: 12px 10px 4px;
+}
+
+.small-dish span {
+    font-size: 14px;
+    color: #c29a5b;
+    margin-bottom: 12px;
+    display: block;
+}
